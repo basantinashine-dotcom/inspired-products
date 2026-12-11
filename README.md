@@ -1,6 +1,9 @@
 # Inspired Products
 
-Building inspired products
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+Products I built to understand how the ones I admire work: small, honest rebuilds of ideas worth
+learning from.
 
 ## Explore the projects
 
