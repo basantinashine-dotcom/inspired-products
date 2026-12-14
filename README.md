@@ -33,7 +33,7 @@ Decision Log runs on your own computer too, reading a folder of Markdown notes. 
 ## Repository structure
 
 ```text
-learn-by-building/
+inspired-products/
 ├── apps/
 │   └── campaign-lab/
 │       ├── .openai/hosting.json
